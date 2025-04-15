@@ -97,13 +97,13 @@ Fetches blog data for a single blog post
 
 ```json
 {
-  "link": "<Link>"
+  "link": "/year/month/date/first-100-chars-of-title"
 }
 ```
 
 | Parameter | Type   | Description                                                      | Required |
 | --------- | ------ | ---------------------------------------------------------------- | -------- |
-| Link      | string | This paramters represents the URL where the blog post is located | Yes      |
+| link      | string | This paramters represents the URL where the blog post is located | Yes      |
 
 ## Validations
 
