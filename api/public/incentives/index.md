@@ -51,6 +51,7 @@ Fetches financial incentive data for the /incentives page.
       "title": "<Title>",
       "image": "<Image Link>",
       "summary": "<Summary>",
+      "status": "<Status>",
       "lastUpdate": "<Timestamp>",
       "created": "<Timestamp>"
     }
@@ -76,6 +77,8 @@ Fetches financial incentive data for the /incentives page.
 - Summary must include the first 100 words from the related resource and then three dots (`...`) needs to be appended at the end.
 
 - The URL for the page will be generated on runtime, and will follow the following critera: /year/month/date/first-100-chars-of-title. It is important to note that everything will be in lowercase.
+
+- `status` in response could be one of the following: `planned`, `ongoing`, `completed`.
 
 ---
 
@@ -125,6 +128,7 @@ Fetches financial incentive data for a single article
     "title": "<Title>",
     "image": "<Image Link>",
     "body": "<Markdown>",
+    "status": "<Status>",
     "lastUpdate": "<Timestamp>",
     "created": "<Timestamp>"
   }
@@ -147,3 +151,5 @@ Fetches financial incentive data for a single article
 - Generated ID must be the primary key from the database.
 
 - `body` property in the return object must by validated markdown.
+
+- `status` in response could be one of the following: `planned`, `ongoing`, `completed`.
