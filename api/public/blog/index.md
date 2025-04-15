@@ -126,7 +126,16 @@ Fetches blog data for a single blog post
     "image": "<Image Link>",
     "body": "<Markdown>",
     "lastUpdate": "<Timestamp>",
-    "created": "<Timestamp>"
+    "created": "<Timestamp>",
+    "comments": {
+      {
+        "id": "<Generated ID>",
+        "name": "<Name of person posting>",
+        "text": "<Comment Text>",
+        "time": "<Timestamp>",
+        "reply": "<Id which the reply is directed at>"
+      }
+    }
   }
 }
 ```
