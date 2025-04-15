@@ -126,7 +126,16 @@ Fetches news data for a single article
     "image": "<Image Link>",
     "body": "<Markdown>",
     "lastUpdate": "<Timestamp>",
-    "created": "<Timestamp>"
+    "created": "<Timestamp>",
+    "comments": {
+      {
+        "id": "<Generated ID>",
+        "name": "<Name of person posting>",
+        "text": "<Comment Text>",
+        "time": "<Timestamp>",
+        "reply": "<Id which the reply is directed at>"
+      }
+    }
   }
 }
 ```
