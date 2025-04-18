@@ -52,7 +52,8 @@ Fetches news data for the /news page.
       "image": "<Image Link>",
       "summary": "<Summary>",
       "lastUpdate": "<Timestamp>",
-      "created": "<Timestamp>"
+      "created": "<Timestamp>",
+      "tags": "<Array of Tags>"
     }
   }
 }
@@ -127,6 +128,7 @@ Fetches news data for a single article
     "body": "<Markdown>",
     "lastUpdate": "<Timestamp>",
     "created": "<Timestamp>",
+    "tags": "<Array of Tags>"
     "comments": {
       {
         "id": "<Generated ID>",
