@@ -79,4 +79,5 @@ Describe what this method does.
 
 ## Notes:
 
-- Include any relevant details, such as rate limits or security measures.
+- Include any relevant details, such as rate limits.
+- Note that no authentication is required for any endpoints.

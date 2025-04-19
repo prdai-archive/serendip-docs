@@ -45,7 +45,7 @@ This method subscribes the provided email to the newsletter mailing list.
 
 ## Response
 
-### Success Response (200 OK)
+### Success Response (201 Created)
 
 ```json
 {
@@ -59,8 +59,7 @@ This method subscribes the provided email to the newsletter mailing list.
 
 ```json
 {
-  "success": false,
-  "message": "<message>"
+  "detail": "<message>"
 }
 ```
 
@@ -68,8 +67,15 @@ This method subscribes the provided email to the newsletter mailing list.
 
 ```json
 {
-  "success": false,
-  "message": "Email already subscribed"
+  "detail": "Email already subscribed"
+}
+```
+
+#### 500 Internal Server Error
+
+```json
+{
+  "detail": "Failed to subscribe email"
 }
 ```
 
@@ -77,7 +83,3 @@ This method subscribes the provided email to the newsletter mailing list.
 
 - Ensure that the email is valid and not already subscribed to avoid conflicts.
 - A rate limit of 5 requests per minute per IP address is enforced.
-
-```
-
-```

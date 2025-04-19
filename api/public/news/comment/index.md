@@ -105,6 +105,6 @@ Failure to meet these conditions will return:
 
 ## Notes
 
-- This endpoint assumes the client is authorized to comment. Ensure authentication tokens are provided if required.
+- No authentication is required for this endpoint.
 - `reply` must point to a valid existing comment ID in the same article thread.
 - Timestamps should be in UTC format using ISO 8601 (e.g., `2025-04-15T10:00:00Z`).
